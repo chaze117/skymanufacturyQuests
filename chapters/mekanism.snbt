@@ -1,0 +1,49 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "3626A458ADDC5988"
+	hide_quest_until_deps_complete: true
+	icon: "mekanism:basic_smelting_factory"
+	id: "6F863DCFC72CA978"
+	order_index: 0
+	progression_mode: "linear"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "013461250A84094A"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "190D1CD018374C30"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["013461250A84094A"]
+			id: "22194F5CBD7800BB"
+			tasks: [{
+				id: "0A086F5609BF729E"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22194F5CBD7800BB"]
+			id: "03BFED407F4B4D41"
+			tasks: [{
+				id: "16B49ACD4E901894"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	title: "Mekanism"
+}

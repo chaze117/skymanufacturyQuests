@@ -1,0 +1,52 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "into_the_automation"
+	group: "16DFC5E2B2CAE691"
+	hide_quest_until_deps_complete: true
+	icon: "botanypots:terracotta_botany_pot"
+	id: "586596503E0992C4"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["29931BBBE22A0D89"]
+			id: "2335A150F5FB85BC"
+			subtitle: "Start with the Trees"
+			tasks: [
+				{
+					count: 3L
+					id: "228B8C53D4CEE261"
+					item: "minecraft:brick"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1F6B32572A4E209D"
+					item: { Count: 3, id: "minecraft:terracotta" }
+					type: "item"
+				}
+				{
+					id: "013B3538ED141EB2"
+					item: "botanypots:terracotta_botany_pot"
+					type: "item"
+				}
+			]
+			title: "Pots"
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2335A150F5FB85BC"]
+			id: "662FE7278A78E074"
+			tasks: [{
+				id: "27802933AF7601FF"
+				item: "botanypots:terracotta_hopper_botany_pot"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+	]
+	title: "Into the Automation"
+}

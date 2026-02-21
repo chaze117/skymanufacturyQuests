@@ -1,0 +1,6 @@
+{
+	chapter_groups: [
+		{ id: "16DFC5E2B2CAE691", title: "Main Questline" }
+		{ id: "3626A458ADDC5988", title: "Tech" }
+	]
+}

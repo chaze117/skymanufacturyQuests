@@ -1,0 +1,474 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oh_the_trees"
+	group: "16DFC5E2B2CAE691"
+	icon: "skytrees:dirt_sapling"
+	id: "5D9B734434EA9726"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			description: [
+				"You’re literally growing dirt now."
+				"Rock bottom? Not yet."
+			]
+			id: "5E36D74B80464071"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "4E39FEC6916E8681"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "020C7AC2F45AE2BB"
+					table_id: 2832688154950371255L
+					type: "loot"
+				}
+			]
+			subtitle: "Welcome to tree-based survival."
+			tasks: [{
+				id: "5D2BF84503FC20A9"
+				item: "skytrees:dirt_sapling"
+				type: "item"
+			}]
+			title: "Dirty Deeds"
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5E36D74B80464071"]
+			id: "7DB07E4BC58D0762"
+			tasks: [{
+				id: "4A08AB4AC3039592"
+				item: "skytrees:petrified_sapling"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5E36D74B80464071"]
+			id: "4ABAC16C5890465D"
+			tasks: [{
+				id: "4A8AC854B36A8CFE"
+				item: "skytrees:dirt_acorn"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4ABAC16C5890465D"]
+			id: "2840E6251C484F19"
+			tasks: [{
+				id: "6A0775A2F8A15B9D"
+				item: "skytrees:dirt_roastedacorn"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7DB07E4BC58D0762"]
+			id: "29931BBBE22A0D89"
+			tasks: [{
+				id: "744E334D252C92C8"
+				item: "skytrees:clay_sapling"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7DB07E4BC58D0762"]
+			id: "5A71CCE9BBD0AE73"
+			tasks: [{
+				id: "11F90D05007F4895"
+				item: "skytrees:bone_sapling"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7DB07E4BC58D0762"]
+			id: "70F91D3FEB5BE8FA"
+			tasks: [{
+				id: "69AE74FAE273C7F7"
+				item: "skytrees:gravel_sapling"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"29931BBBE22A0D89"
+				"5A71CCE9BBD0AE73"
+			]
+			id: "24F58C2ED6C10848"
+			tasks: [{
+				id: "4796467254EEC64A"
+				item: "skytrees:cottonwood_sapling"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["70F91D3FEB5BE8FA"]
+			id: "2CF0C2DF887493B9"
+			tasks: [{
+				id: "01760B3E8DB4AACE"
+				item: "skytrees:sand_sapling"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2CF0C2DF887493B9"]
+			id: "7A38A7A537AB4FE7"
+			tasks: [
+				{
+					id: "1A88D321C70587E4"
+					item: "skytrees:tin_amber"
+					type: "item"
+				}
+				{
+					id: "6B9A5FCE1BB877D5"
+					item: "skytrees:tin_sapling"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2CF0C2DF887493B9"]
+			id: "6F7780DED3963A44"
+			tasks: [{
+				id: "25A7B1DC152F39AF"
+				item: "skytrees:coal_sapling"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6F7780DED3963A44"]
+			id: "2C28A1120887518C"
+			tasks: [{
+				id: "16832D0BAD667ED9"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6F7780DED3963A44"]
+			id: "62AD160446F65EDE"
+			tasks: [
+				{
+					id: "20D5F7735574687C"
+					item: "skytrees:iron_amber"
+					type: "item"
+				}
+				{
+					id: "7AB99E5A6ED6ED18"
+					item: "skytrees:iron_sapling"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6F7780DED3963A44"]
+			id: "27D4CDDC0FEFCEA0"
+			tasks: [{
+				id: "413B272325940654"
+				item: "skytrees:lapis_sapling"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["62AD160446F65EDE"]
+			id: "3980286BBB41B21F"
+			tasks: [
+				{
+					count: 3L
+					id: "473ED5D47D6C67D5"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "53F8DE7D97BD2B0B"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["62AD160446F65EDE"]
+			id: "59FFBD660D65E3EA"
+			tasks: [
+				{
+					id: "500EE0874372A661"
+					item: "skytrees:lead_amber"
+					type: "item"
+				}
+				{
+					id: "3645864A1D2B7BA7"
+					item: "skytrees:lead_sapling"
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["62AD160446F65EDE"]
+			id: "40B527E2ED1D6D9C"
+			tasks: [{
+				id: "65FA680DFB702554"
+				item: "skytrees:redstone_sapling"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["59FFBD660D65E3EA"]
+			id: "11A294A543E52A15"
+			tasks: [
+				{
+					id: "619661C356EA7D62"
+					item: "skytrees:gold_amber"
+					type: "item"
+				}
+				{
+					id: "6033FD141423BE49"
+					item: "skytrees:gold_sapling"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["11A294A543E52A15"]
+			id: "772A01D2512FCDE3"
+			tasks: [
+				{
+					id: "7DE0DAD912F6B03E"
+					item: "skytrees:diamond_sapling"
+					type: "item"
+				}
+				{
+					id: "03F1267E50D43A34"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7DB07E4BC58D0762"]
+			id: "2119B1945B4EFFAA"
+			tasks: [{
+				id: "1C6EC3E836B9E850"
+				item: "minecraft:cobblestone"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["772A01D2512FCDE3"]
+			id: "1648E99E699F956F"
+			tasks: [
+				{
+					id: "22BC729CE6C1822B"
+					item: "skytrees:emerald_sapling"
+					type: "item"
+				}
+				{
+					id: "34A572E1807C8FBB"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["40B527E2ED1D6D9C"]
+			id: "205B38B026546005"
+			tasks: [
+				{
+					id: "1C5CD6195B3F72FD"
+					item: "minecraft:netherrack"
+					type: "item"
+				}
+				{
+					id: "72E1FAF6E3EAAA76"
+					item: "skytrees:netherrack_sapling"
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["40B527E2ED1D6D9C"]
+			id: "67B17E09A232831B"
+			tasks: [{
+				id: "28E03527467219A9"
+				item: "skytrees:glowstone_sapling"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"205B38B026546005"
+				"1648E99E699F956F"
+			]
+			id: "445623DCE656D5A0"
+			tasks: [
+				{
+					id: "55D3DFD2FB2D1533"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					id: "7142E3E984409155"
+					item: "skytrees:quartz_sapling"
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1648E99E699F956F"]
+			id: "70E2D941E4C12490"
+			tasks: [
+				{
+					id: "02B70F96751CD56E"
+					item: "skytrees:cobalt_amber"
+					type: "item"
+				}
+				{
+					id: "1942B62F2507E7DC"
+					item: "skytrees:cobalt_sapling"
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2CF0C2DF887493B9"]
+			id: "233BB1C58A5F152C"
+			tasks: [
+				{
+					id: "129B669192AC08F9"
+					item: "skytrees:copper_amber"
+					type: "item"
+				}
+				{
+					id: "21B0925AC5511097"
+					item: "skytrees:copper_sapling"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["772A01D2512FCDE3"]
+			id: "3ECAC0D067307D93"
+			tasks: [
+				{
+					id: "2CB58D48700C23F4"
+					item: "skytrees:osmium_amber"
+					type: "item"
+				}
+				{
+					id: "76DBF276D80278AE"
+					item: "skytrees:osmium_sapling"
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			id: "7365DA58FFC12960"
+			shape: "diamond"
+			tasks: [
+				{
+					id: "17285767277E09D8"
+					item: "skytrees:zinc_amber"
+					type: "item"
+				}
+				{
+					id: "6B0EDCF9F388CC19"
+					item: "skytrees:zinc_sapling"
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["70E2D941E4C12490"]
+			id: "697CA45D1A8E600D"
+			tasks: [{
+				id: "5FBD5B1D0179D549"
+				item: "skytrees:uranium_sapling"
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			id: "5149C66C70B430D5"
+			shape: "diamond"
+			tasks: [{
+				id: "1CBB7F344D305C6A"
+				item: "skytrees:cookie_sapling"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			id: "70A865C9939E0071"
+			shape: "diamond"
+			tasks: [{
+				id: "0CF048123F4287A6"
+				item: "skytrees:bacon_sapling"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+	]
+	subtitle: ["...you remember"]
+	title: "Oh the Trees..."
+}

@@ -1,0 +1,370 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: "16DFC5E2B2CAE691"
+	icon: "minecraft:crafting_table"
+	id: "014532AA633C0CE7"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "minecraft:crafting_table"
+			id: "76791D466596B176"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "72AE7DFF22F95D3C"
+				title: "Getting Started"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76791D466596B176"]
+			id: "31FF7D787C19EFBE"
+			tasks: [{
+				count: 4L
+				id: "60CAED229DF0307F"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["31FF7D787C19EFBE"]
+			id: "7256CFAD22F9E42B"
+			tasks: [{
+				id: "753BEDE33AB7E9C4"
+				item: "exdeorum:oak_barrel"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"29931BBBE22A0D89"
+				"53F8DE7D97BD2B0B"
+			]
+			dependency_requirement: "one_completed"
+			id: "5E60E71F9FC2D7AA"
+			tasks: [
+				{
+					id: "53E70D1CEBA2118E"
+					item: "minecraft:water_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7EBB8725C8B3D8C6"
+					item: "exdeorum:porcelain_water_bucket"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7256CFAD22F9E42B"]
+			id: "708D528131FF47CC"
+			tasks: [{
+				id: "6C39FC1AF7CD794B"
+				item: "exdeorum:stone_barrel"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["64BBA1B470080D4E"]
+			id: "7EB6D26E843441F6"
+			rewards: [{
+				id: "3AE76DD1867B9BB4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "3932A59ECF55E511"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"29931BBBE22A0D89"
+				"22EF61924C2429DF"
+			]
+			id: "161EE650A625B368"
+			tasks: [{
+				id: "7A9DAE999944E845"
+				item: "exdeorum:porcelain_bucket"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["161EE650A625B368"]
+			id: "30B4C9CCFE509D50"
+			tasks: [{
+				id: "7E5DD5D93D02B0A6"
+				item: "exdeorum:porcelain_crucible"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30B4C9CCFE509D50"]
+			id: "5BEC00A55DF92FC7"
+			tasks: [
+				{
+					id: "1524B20C3AD7F64C"
+					item: "minecraft:lava_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0D2921BABB88C28B"
+					item: "exdeorum:porcelain_lava_bucket"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5BEC00A55DF92FC7"
+				"5E60E71F9FC2D7AA"
+			]
+			id: "7ADADFDFC266292D"
+			tasks: [{
+				id: "67E53F71F8183BD8"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["24F58C2ED6C10848"]
+			id: "64BBA1B470080D4E"
+			tasks: [{
+				id: "6CDE0C3021F5760E"
+				item: "minecraft:string"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7256CFAD22F9E42B"]
+			id: "3EDD16F47041AD8D"
+			tasks: [{
+				id: "3729FEE579F261D2"
+				item: "minecraft:slime_block"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5C397684203EE512"]
+			id: "22EF61924C2429DF"
+			tasks: [{
+				id: "4293627A8EC1A23B"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BEC00A55DF92FC7"]
+			id: "03AFFCE49EEB7A32"
+			tasks: [{
+				id: "0A255E12A4F4FCBD"
+				item: "cobblefordays:tier_1"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["76791D466596B176"]
+			id: "5C397684203EE512"
+			tasks: [{
+				count: 8L
+				id: "1198EFB16FB70C61"
+				item: { Count: 8, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03AFFCE49EEB7A32"]
+			id: "17ADDD81687C842F"
+			tasks: [{
+				id: "2129DD3982B0EC73"
+				item: "cobblefordays:tier_2"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["17ADDD81687C842F"]
+			id: "6BFAE842E6D35F06"
+			tasks: [{
+				id: "40F72841172D5B02"
+				item: "cobblefordays:tier_3"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6BFAE842E6D35F06"]
+			id: "622214F3CC10436E"
+			tasks: [{
+				id: "5A5AC529076C9F01"
+				item: "cobblefordays:tier_4"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["622214F3CC10436E"]
+			id: "2E9F82C00C7AF7F1"
+			tasks: [{
+				id: "4D018488C942325B"
+				item: "cobblefordays:tier_5"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["03AFFCE49EEB7A32"]
+			id: "5619A25B83FD0214"
+			tasks: [{
+				id: "729023EF0991FF83"
+				item: "functionalstorage:simple_compacting_drawer"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22EF61924C2429DF"]
+			id: "3A2B8AB6C1695DE1"
+			tasks: [{
+				id: "7844B2DBB754C285"
+				item: "ironfurnaces:iron_furnace"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3A2B8AB6C1695DE1"]
+			id: "2F35E0A71D9A9383"
+			tasks: [{
+				id: "74517047B5254C53"
+				item: "ironfurnaces:gold_furnace"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2F35E0A71D9A9383"]
+			id: "7485B10E45C13F66"
+			tasks: [{
+				id: "2C5A46E1CD560D08"
+				item: "ironfurnaces:diamond_furnace"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7485B10E45C13F66"]
+			id: "184EF36EC6B8DC49"
+			tasks: [{
+				id: "1EEBB8CA7AE023C2"
+				item: "ironfurnaces:emerald_furnace"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["184EF36EC6B8DC49"]
+			id: "60A65C1151FD02D9"
+			tasks: [{
+				id: "6FCF612C6A0C0DE5"
+				item: "ironfurnaces:obsidian_furnace"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["60A65C1151FD02D9"]
+			id: "79A02E2CFDD92004"
+			tasks: [{
+				id: "63223A4C8DA70BA0"
+				item: "ironfurnaces:netherite_furnace"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["76791D466596B176"]
+			id: "1E036642B86C1EA9"
+			tasks: [{
+				id: "774CA41C876830BE"
+				item: "minecraft:wheat_seeds"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1E036642B86C1EA9"]
+			id: "6D48F859B363E35C"
+			tasks: [{
+				id: "3919FF3991A3516E"
+				item: "mysticalagriculture:inferium_essence"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6D48F859B363E35C"]
+			id: "41186366685ABAC9"
+			tasks: [{
+				id: "4F27C6CA62FB3C5F"
+				item: "mysticalagriculture:inferium_seeds"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+	]
+	title: "Getting Started"
+}
